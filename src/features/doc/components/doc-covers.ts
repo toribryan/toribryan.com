@@ -4,6 +4,7 @@ import { PortfolioPostCover } from "@/features/covers/iso-covers"
 import { FolderArtCover } from "@/features/folder-art/folder-art-gallery"
 
 import { AgenticDesignSystemCover } from "./agentic-design-system-cover"
+import { DesignSystemBibleCover } from "./design-system-bible-cover"
 import { DesignSystemOverhaulCover } from "./design-system-overhaul-cover"
 import { FiboCover } from "./fibo-cover"
 import { HomeListingOnboardingCover } from "./home-listing-onboarding-cover"
@@ -19,6 +20,7 @@ import { VoiceMemoCover } from "./voice-memo-cover"
  */
 export const DOC_COVERS: Record<string, ComponentType<{ loop?: boolean }>> = {
   "agentic-design-system": AgenticDesignSystemCover,
+  "design-system-bible": DesignSystemBibleCover,
   "design-system-overhaul": DesignSystemOverhaulCover,
   fibo: FiboCover,
   "folder-art": FolderArtCover,
