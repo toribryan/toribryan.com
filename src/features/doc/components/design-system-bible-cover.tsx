@@ -137,7 +137,6 @@ export function DesignSystemBibleCover({ loop = false }: { loop?: boolean }) {
             y={62}
             fontSize={46}
             fontWeight={600}
-            letterSpacing={-1.2}
             className="fill-foreground font-display"
           >
             A field guide to
@@ -146,7 +145,6 @@ export function DesignSystemBibleCover({ loop = false }: { loop?: boolean }) {
             y={116}
             fontSize={46}
             fontWeight={600}
-            letterSpacing={-1.2}
             className="fill-foreground font-display"
           >
             design systems.
