@@ -2,7 +2,9 @@
 // and the MP4 that Messages plays. Run against a running site, a production
 // build (`npm run build && npm start`) for the cleanest capture:
 //
-//   npm run og [-- http://localhost:3000]
+//   npm run og [-- http://localhost:3000 [/work/slug ...]]
+//
+// Name routes after the URL to capture only those and keep the rest.
 //
 // Writes public/og/<route>.{png,mp4} and src/config/og-routes.json, which the
 // pages' metadata reads to point at them.
@@ -16,6 +18,7 @@ import ffmpeg from "ffmpeg-static"
 import { chromium } from "playwright"
 
 const base = process.argv[2] ?? "http://localhost:3000"
+const only = process.argv.slice(3)
 const size = { width: 1200, height: 630 }
 const LEAD = 2 // seconds of load trimmed off the front of each recording
 const CLIP = 6 // seconds kept
@@ -31,8 +34,12 @@ const routes = [...index.matchAll(/href="\/og-frame(\/[^"]+)"/g)].map(
   (m) => m[1]
 )
 assert.ok(routes.length > 0, "the /og-frame index lists no routes")
+for (const route of only) {
+  assert.ok(routes.includes(route), `the /og-frame index has no ${route}`)
+}
+const capture = only.length > 0 ? only : routes
 
-fs.rmSync("public/og", { recursive: true, force: true })
+if (only.length === 0) fs.rmSync("public/og", { recursive: true, force: true })
 const browser = await chromium.launch()
 const still = await browser.newContext({
   viewport: size,
@@ -50,7 +57,7 @@ async function open(context, route) {
   return page
 }
 
-for (const route of routes) {
+for (const route of capture) {
   const out = path.join("public/og", route)
   fs.mkdirSync(path.dirname(out), { recursive: true })
 
@@ -103,4 +110,4 @@ fs.writeFileSync(
   "src/config/og-routes.json",
   JSON.stringify(routes.toSorted(), null, 2) + "\n"
 )
-console.log(`${routes.length} previews in public/og`)
+console.log(`${capture.length} previews in public/og`)
