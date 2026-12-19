@@ -16,9 +16,9 @@ export const USER: User = {
   address: "Arizona, United States",
   emailB64: "dG9yaWJyeWFuLmRlc2lnbkBnbWFpbC5jb20=", // toribryan.design@gmail.com
   website: "https://toribryan.com",
-  jobTitle: "Product Designer",
+  jobTitle: "Senior Product Designer @ ClickHouse",
   /** Shown under the name in the hero; broader than the job title. */
-  discipline: "Product Designer",
+  discipline: "Senior Product Designer @ ClickHouse",
   jobs: [
     {
       title: "Staff Product Designer",
