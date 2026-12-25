@@ -115,7 +115,7 @@ Product: [WebSweep](https://proctorio.com/solutions/vault), in Vault
 
 Product: [AuthorProof](https://proctorio.com/solutions/origin), in Origin
 
-- Took it from brief to production-ready MVP in 4 to 6 weeks. [Case study](/work/author-proof).
+- Took it from brief to production-ready MVP in 4 to 6 weeks.
 
 Product: [Integrity](https://proctorio.com/solutions/integrity), Proctorio's proctoring
 
