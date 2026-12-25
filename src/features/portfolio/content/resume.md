@@ -30,7 +30,7 @@ Five years in B2B and B2C product design. Started as Proctorio's first design in
 - Owned the multi-brand design system and its governance while leading design across 3 products and 8 surfaces.
 - Led the [legacy system overhaul](https://toribryan.com/work/design-system-overhaul) with 2 engineers: a 37-component MVP in 60 days on rebuilt semantic tokens that cut card variants from 587 to 32 and button variants from 1,160 to 480, and took buttons from roughly 40% failing WCAG to 100% AAA.
 - [Aligned the Figma library to the codebase 1:1 so an LLM could read it](https://toribryan.com/work/agentic-design-system), then wrote the team's [Claude Code skill framework](https://toribryan.com/latest/design-skills-infrastructure) and hooks that carry prototype changes into specs and release notes. Specs that took 3 days to 2 weeks now take under 30 minutes, returning about 80 hours per cycle, and the whole team adopted it.
-- Took [AuthorProof](https://toribryan.com/work/author-proof), an AI authorship-verification tool, from brief to production-ready MVP in 4 to 6 weeks. An architecture audit found 4 constraints that broke its core promise, and the smaller flow pitched in its place cut the wait before a quiz from about 10 minutes to seconds.
+- Took AuthorProof, an AI authorship-verification tool, from brief to production-ready MVP in 4 to 6 weeks. An architecture audit found 4 constraints that broke its core promise, and the smaller flow pitched in its place cut the wait before a quiz from about 10 minutes to seconds.
 - Designed dense operational screens for Proctor Coverage Analytics and the Support Agent Dashboard, brought usability testing back into the process, and mentored junior designers and interns.
 
 **Product Designer** | Jun 2025 – Sep 2025
